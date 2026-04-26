@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+undo_log.jsonl
+*.db
+.coverage
+dist/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+SpringCleanArchives/

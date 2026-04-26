@@ -1,0 +1,25 @@
+[scan]
+paths = ["~/"]
+exclude = ["~/Documents/**", "~/Pictures/**", "~/Music/**", "~/Movies/**", "~/Desktop/**"]
+max_scan_depth = 10
+
+[policy]
+allow_delete_orphan_node_modules = true
+allow_delete_pycache = true
+allow_empty_trash = true
+allow_docker_cleanup = true
+
+downloads_age_days = 30
+log_truncate_bytes = 1000000
+min_file_size_bytes = 102400
+min_duplicate_size_bytes = 1024
+
+allow_aggressive = false
+
+[archive]
+enabled = true
+archive_dir = "~/SpringCleanArchives"
+compression = "zip"
+
+[ui]
+refresh_rate = 10
